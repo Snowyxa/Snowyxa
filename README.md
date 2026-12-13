@@ -7,12 +7,12 @@
 
 ---
 
-- 🎓 22-year-old passionate about tech
-- 💻 Striving to be a great developer
-- 🏋️‍♂️ Sports & fitness enthusiast
-- 🌱 Always learning something new
+- 🎓 24-year-old passionate about tech
+- 💻 Hoping AI doesn't take my wife aswell
+- 🏋️‍♂️ Tennis addict
+- 🌱 Always learning something new (bc I'm jobless)
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me (I hate linkedin):</h3>
 <p align="left">
   <a href="https://www.linkedin.com/in/xan-pinson/" target="blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" />
