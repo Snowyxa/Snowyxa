@@ -39,9 +39,8 @@
 
 <h3 align="left">✨ Fun Facts & Interests</h3>
 
-- 🤖 AI & Automation enthusiast
+- 🤖 Love hate relationship with AI
 - ☁️ Sometimes I visit gravesites like Stack overflow 
-- 🎮 Gamer (ye im a gamer 🆒)
 - 🗺️ Just wanna go somewhere warm. 
 
 ---
