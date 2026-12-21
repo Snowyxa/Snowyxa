@@ -1,5 +1,5 @@
 <h1 align="center">Hey Hey 👋, I'm Xan</h1>
-<h3 align="center">Applied Informatics Student & Aspiring Developer from Belgium 🇧🇪</h3>
+<h3 align="center">Informatics student & Aspiring PRO VIBE CODER from Belgium 🇧🇪</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Snowyxa&label=Profile%20views&color=53d5fd&style=flat" alt="Snowyxa" />
